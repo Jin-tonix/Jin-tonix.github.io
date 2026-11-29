@@ -28,7 +28,7 @@ test('renders the English portfolio hero and accessible showreel controls', () =
   expect(screen.getByText('shared skills used by all agents')).toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Career description (PDF)' })).toHaveAttribute(
     'href',
-    '/files/career-description-en.pdf'
+    '/documents/Jinhee_Mok_Career_History.pdf'
   );
 
   fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
@@ -72,7 +72,7 @@ test('shows seven Korean case slides, the new stats, and the résumé link on th
   expect(screen.getByText('에이전트가 같이 쓰는 공용 스킬')).toBeInTheDocument();
   expect(screen.getByRole('link', { name: '경력기술서 (PDF)' })).toHaveAttribute(
     'href',
-    '/files/career-description-ko.pdf'
+    '/documents/%EB%AA%A9%EC%A7%84%ED%9D%AC_%EA%B2%BD%EB%A0%A5%EA%B8%B0%EC%88%A0%EC%84%9C.pdf'
   );
 });
 
